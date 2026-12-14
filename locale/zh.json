@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "OneFeedAPI",
+    "description": "查找公开笔记、达人与评论，先核对费用再查询。",
+    "detail": "docs/DETAIL.md"
+  }
+}

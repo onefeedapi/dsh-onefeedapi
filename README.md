@@ -1,0 +1,17 @@
+# OneFeedAPI for DeepSeek Harness
+
+Install in a DSH profile with Node.js 20+ and npx on PATH.
+
+```sh
+dsh plugin --profile web add @onefeedapi/dsh
+```
+
+Restart the profile. The plugin starts the pinned OneFeedAPI MCP bridge via npx. First launch downloads the bridge from npm. Set ONEFEED_API_KEY in the host environment only for authenticated operations. Use a dedicated limited key. Do not place secrets in prompts or shared files.
+
+免费试用提示词：请用 find 和 describe 查小红书笔记搜索参数与单页费用，确认价格后停下，不要执行 call。
+
+Try “Find the Douyin trends API and explain its cost. Stop before calling it.” Use find and describe without a key. Live call requires a positive max_price in USD per request. Empty pages and some failures can cost credits. Confirm the total budget first. Never auto-retry. Use account for balance and read_more for saved results. The MCP bridge enforces a per-call cap, not an aggregate budget.
+
+[Setup](https://onefeedapi.com/mcp/) · [Pricing](https://onefeedapi.com/pricing/) · [Console](https://onefeedapi.com/console/)
+
+Community connector by OneFeedAPI. No affiliation with DeepSeek. Local configuration and bridge tests do not imply marketplace approval.

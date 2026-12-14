@@ -1,0 +1,10 @@
+- insert:
+    - id: onefeedapi-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: onefeedapi
+        transport: stdio
+        command: npx
+        args: ['-y', '@onefeedapi/mcp@0.1.1']
+        env:
+          ONEFEED_API_KEY: !!js process.env.ONEFEED_API_KEY || ''
