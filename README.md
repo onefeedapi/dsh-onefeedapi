@@ -1,5 +1,9 @@
 # OneFeedAPI for DeepSeek Harness
 
+**Access and billing.** Discovery is free. Live queries require a OneFeedAPI key and may incur charges, including for empty results and certain errors.
+
+**密钥与费用**　预览接口和价格免费。实时查询需要 OneFeedAPI 密钥，空结果和部分异常也可能计费。请先确认每次请求的金额上限。
+
 Install in a DSH profile with Node.js 20+ and npx on PATH.
 
 ```sh
@@ -15,3 +19,7 @@ Try “Find the Douyin trends API and explain its cost. Stop before calling it.�
 [Setup](https://onefeedapi.com/mcp/) · [Pricing](https://onefeedapi.com/pricing/) · [Console](https://onefeedapi.com/console/)
 
 Community connector by OneFeedAPI. No affiliation with DeepSeek. Local configuration and bridge tests do not imply marketplace approval.
+
+## License
+
+The [MIT License](LICENSE) covers the connector in this repository. It does not grant API credits or rights to the hosted service, the separately distributed MCP bridge or third-party content.

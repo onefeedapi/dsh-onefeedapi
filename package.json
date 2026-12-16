@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "type": "module",
   "description": "DeepSeek Harness MCP connector for OneFeedAPI social media research, with per-request USD caps.",
+  "license": "MIT",
   "author": "OneFeedAPI",
   "homepage": "https://onefeedapi.com/mcp/",
   "repository": {
