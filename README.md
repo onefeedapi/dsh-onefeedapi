@@ -1,4 +1,16 @@
-# OneFeedAPI for DeepSeek Harness
+# DeepSeek Harness 小红书搜索与费用预览 · Preview Xiaohongshu search in DeepSeek Harness
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=dsh-onefeedapi&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=dsh-onefeedapi&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=dsh-onefeedapi&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=dsh-onefeedapi&utm_content=readme_en)
+
+在 web 配置中安装后，先用 find 定位笔记搜索，再用 describe 看必填项。看到参数和价格就停止。只有决定查询具体主题并设置限价后才执行 call。
+
+Install in the web profile. Use find to locate note search and describe to inspect required fields. Stop at the price preview until a topic and spending limit are approved for call.
+
+| 中文接口文档 | API reference |
+|---|---|
+| [小红书笔记搜索](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=dsh-onefeedapi&utm_content=reference_zh) | [Xiaohongshu note search](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=dsh-onefeedapi&utm_content=reference_en) |
 
 **Access and billing.** Discovery is free. Live queries require a OneFeedAPI key and may incur charges, including for empty results and certain errors.
 
@@ -16,7 +28,7 @@ Restart the profile. The plugin starts the pinned OneFeedAPI MCP bridge via npx.
 
 Try “Find the Douyin trends API and explain its cost. Stop before calling it.” Use find and describe without a key. Live call requires a positive max_price in USD per request. Empty pages and some failures can cost credits. Confirm the total budget first. Never auto-retry. Use account for balance and read_more for saved results. The MCP bridge enforces a per-call cap, not an aggregate budget.
 
-[Setup](https://onefeedapi.com/mcp/) · [Pricing](https://onefeedapi.com/pricing/) · [Console](https://onefeedapi.com/console/)
+[Setup](https://onefeedapi.com/mcp/) · [Pricing](https://onefeedapi.com/pricing/)
 
 Community connector by OneFeedAPI. No affiliation with DeepSeek. Local configuration and bridge tests do not imply marketplace approval.
 
