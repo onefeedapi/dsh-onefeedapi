@@ -14,7 +14,7 @@ Install in the web profile. Use find to locate note search and describe to inspe
 
 **Access and billing.** Discovery is free. Live queries require a OneFeedAPI key and may incur charges, including for empty results and certain errors.
 
-**密钥与费用**　预览接口和价格免费。实时查询需要 OneFeedAPI 密钥，空结果和部分异常也可能计费。请先确认每次请求的金额上限。
+**密钥与费用**　预览接口和价格免费。实时查询需要 OneFeedAPI 密钥，失败请求不扣费，成功返回空列表可能计费。请先确认每次请求的金额上限。
 
 Install in a DSH profile with Node.js 20+ and npx on PATH.
 
@@ -26,7 +26,7 @@ Restart the profile. The plugin starts the pinned OneFeedAPI MCP bridge via npx.
 
 免费试用提示词：请用 find 和 describe 查小红书笔记搜索参数与单页费用，确认价格后停下，不要执行 call。
 
-Try “Find the Douyin trends API and explain its cost. Stop before calling it.” Use find and describe without a key. Live call requires a positive max_price in USD per request. Empty pages and some failures can cost credits. Confirm the total budget first. Never auto-retry. Use account for balance and read_more for saved results. The MCP bridge enforces a per-call cap, not an aggregate budget.
+Try “Find the Douyin trends API and explain its cost. Stop before calling it.” Use find and describe without a key. Live call requires a positive max_price in USD per request. Successful empty pages may use credits. Failed requests are free. Confirm the total budget first. Never auto-retry. Use account for balance and read_more for saved results. The MCP bridge enforces a per-call cap, not an aggregate budget.
 
 [Setup](https://onefeedapi.com/mcp/) · [Pricing](https://onefeedapi.com/pricing/)
 
